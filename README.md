@@ -37,7 +37,7 @@
 2. Download the **Flash Download Tool**
 
 3. Download the **Firmware** file:
-   👉 [Firmware.zip](https://github.com/path-to-firmware) *(Available in this directory)*
+   👉 [Firmware.zip](https://github.com/Transtak-Pte-Ltd/xiaozhi_ai_chatbot/tree/main) *(Available in this directory)*
 
 4. Extract the downloaded files
 
